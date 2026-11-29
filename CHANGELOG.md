@@ -12,7 +12,7 @@ See cloning and downloading instructions [here](https://www.ivoyager.dev/develop
 Under development using Godot 4.7.2.
 
 ### Added
-* `tests/template_test.py` runs the Assistant's generic tests and the template's save/load tests (round trip, repeated loads, gates, hotkeys, autosave, dialogs) in a temporary save directory; `TestProbe` (`tests/test_probe.gd`, added in `ivoyager_override2.cfg`) serves it.
+* `tests/template_test.py` runs Core's tests (`addons/ivoyager_core/tools/core_test.py`) and the template's save/load tests (round trip, repeated loads, gates, hotkeys, autosave, dialogs) in a temporary save directory; `TestProbe` (`tests/test_probe.gd`, added in `ivoyager_override2.cfg`) serves it.
 
 ### Changed
 * `template/units.gd` is re-synced with the Units plugin's `units.gd`, so it declares the unit constants an automation client converts by and has the plugin's degree-symbol units.
@@ -20,7 +20,7 @@ Under development using Godot 4.7.2.
 * [Dev ongoing] Updating plugin ivoyager_core with v0.2.3.dev.
 * [Dev ongoing] Updating plugin ivoyager_units with v0.2.3.dev.
 * [Dev ongoing] Updating plugin ivoyager_save with v0.2.3.dev.
-* [Dev ongoing] Updating plugin ivoyager_assistant with v0.0.5.dev.
+* [Dev ongoing] Updating plugin ivoyager_assistant with v0.2.3.dev.
 
 
 ## [v0.2.2] - 2026-10-15

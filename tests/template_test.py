@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Project Template tests through the ivoyager_assistant TCP server.
 
-Runs the Assistant's generic I, Voyager test sequence (its SPECIFICATION.md
-section 9), then the template's save/load tests:
+Runs Core's test sequence (the docstring of
+addons/ivoyager_core/tools/core_test.py), then the template's save/load tests:
 
   - round trip: a named save, a changed state, a load; the persisted state
     (time, speed, user pause, selection, camera, HUDs) and the procedural tree
@@ -40,9 +40,11 @@ import time
 
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(PROJECT_DIR, "addons", "ivoyager_assistant", "tools"))
+sys.path.insert(0, os.path.join(PROJECT_DIR, "addons", "ivoyager_core", "tools"))
 
-from assistant_test import (DEFAULT_PORT, AssistantClient, AssistantError,  # noqa: E402
-                            GodotLauncher, TestRunner)
+from assistant_client import (DEFAULT_PORT, AssistantClient, AssistantError,  # noqa: E402
+                              GodotLauncher)
+from core_test import TestRunner  # noqa: E402
 from godot_executable import find_godot_executable  # noqa: E402
 
 
