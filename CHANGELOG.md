@@ -9,7 +9,7 @@ See cloning and downloading instructions [here](https://www.ivoyager.dev/develop
 
 ## [v0.2.3] - UNRELEASED
 
-Under development using Godot 4.7.2.
+Under development using Godot 4.8.
 
 ### Added
 * `tests/template_test.py` runs Core's tests (`addons/ivoyager_core/tools/core_test.py`) and the template's save/load tests (round trip, repeated loads, gates, hotkeys, autosave, dialogs) in a temporary save directory; `TestProbe` (`tests/test_probe.gd`, added in `ivoyager_override2.cfg`) serves it.
